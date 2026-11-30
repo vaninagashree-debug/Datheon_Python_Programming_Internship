@@ -1,0 +1,7 @@
+Stock,Quantity,Purchase Price,Current Price,Investment,Current Value,Gain/Loss
+AAPL,5,150.0,180.0,750.0,900.0,150.0
+
+Total Investment,750.0
+Current Portfolio Value,900.0
+Total Gain/Loss,150.0
+Percentage Gain/Loss,20.0
